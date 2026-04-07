@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "648792069849",
+    "project_id": "ekik-b52fa",
+    "storage_bucket": "ekik-b52fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648792069849:android:38c1cd008e8b4313d710c8",
+        "android_client_info": {
+          "package_name": "com.example.explore_flutter_2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "648792069849-gn2jfn8kqqe441joa7d2fpav8poching.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.explore_flutter_2",
+            "certificate_hash": "3728256d9357b119de91a73dced5844a7449af0a"
+          }
+        },
+        {
+          "client_id": "648792069849-clf3ud7qm5ibervrhb0aa1jt50jmn8vh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKNTm7IDI75dLibmLdXDcOtDPh446w4OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "648792069849-clf3ud7qm5ibervrhb0aa1jt50jmn8vh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "648792069849-7v7hegg3l7mdofk77qrf4p39cqk06l3d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tuturIdAppMobile"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648792069849:android:315d357f3b454a30d710c8",
+        "android_client_info": {
+          "package_name": "com.example.tutur_id_app_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "648792069849-clf3ud7qm5ibervrhb0aa1jt50jmn8vh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKNTm7IDI75dLibmLdXDcOtDPh446w4OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "648792069849-clf3ud7qm5ibervrhb0aa1jt50jmn8vh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "648792069849-7v7hegg3l7mdofk77qrf4p39cqk06l3d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tuturIdAppMobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
